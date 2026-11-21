@@ -1,3 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0A192F"><title>GPN E-store | GPN Central</title><link rel="stylesheet" href="style.css"></head>
-<body><main class="subshell"><header class="subtop"><span class="subbrand">GPN CENTRAL</span><a class="back" href="index.html">← App Home</a></header><section class="subcontent"><div class="kicker">Guided Path Noida · System Index</div><h1>GPN E-store</h1><p>Books, booklets and study materials page content goes here...</p></section><footer class="subfoot">Guided Path Noida · GPN Central</footer></main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0A192F"><title>GPN E-store | GPN Central</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="gpn-icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<body><main class="subshell">
+<header class="subtop"><span class="subbrand"><span class="dot"></span>GPN CENTRAL</span><a class="back" href="index.html">← App Home</a></header>
+
+<section class="page-hero">
+  <div class="kicker">Guided Path Noida · System Index <span class="badge-sample">Sample Page</span></div>
+  <h1><span class="badge-icon">🛍️</span> GPN E-store</h1>
+  <p class="lede">Booklets, worksheets, PDF bundles and question banks for every class. This page is the app's entry point only — the real store and checkout run on the Guided Path Noida website.</p>
+  <div class="pill-row">
+    <span class="pill"><i></i>Booklets</span>
+    <span class="pill"><i></i>Worksheets</span>
+    <span class="pill"><i></i>PDF Bundles</span>
+    <span class="pill"><i></i>Question Banks</span>
+    <span class="pill"><i></i>My Purchases</span>
+  </div>
+</section>
+
+<section class="subcontent">
+  <h3>What this section will include</h3>
+  <div class="info-grid">
+    <div class="info-card"><span class="ic">📘</span><h4>Booklets</h4><p>Printed and digital chapter booklets for Classes 6–12.</p></div>
+    <div class="info-card"><span class="ic">🧮</span><h4>Worksheets</h4><p>Practice worksheets by subject and chapter.</p></div>
+    <div class="info-card"><span class="ic">🗂️</span><h4>PDF Bundles</h4><p>Combined note + worksheet + solution packs.</p></div>
+    <div class="info-card"><span class="ic">❓</span><h4>Question Banks</h4><p>Curated question sets for exam practice.</p></div>
+    <div class="info-card"><span class="ic">🧾</span><h4>My Purchases</h4><p>Order history and re-download links.</p></div>
+  </div>
+
+  <div class="note-box"><b>Architecture note —</b> as planned, the E-store interface stays on the Blogger-hosted site (embedded from a GitHub-hosted HTML app). GPN Central only provides this navigation button — the store itself is <u>not</u> rebuilt inside the PWA.</div>
+
+  <div class="cta-row" style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-outline btn-sm" href="https://www.guidedpathnoida.in/" target="_blank" rel="noopener">Open Store on Website ↗</a>
+  </div>
+</section>
+
+<nav class="footer-nav"><a href="index.html">Home</a><a href="contact.html">Contact Us</a><a href="locate-us.html">Locate Us</a><a href="disclaimer.html">Disclaimer</a></nav>
+<p class="subfoot">Guided Path Noida · GPN Central</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

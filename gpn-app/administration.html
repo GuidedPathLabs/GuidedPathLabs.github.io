@@ -1,3 +1,37 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0A192F"><title>Administration | GPN Central</title><link rel="stylesheet" href="style.css"></head>
-<body><main class="subshell"><header class="subtop"><span class="subbrand">GPN CENTRAL</span><a class="back" href="index.html">← App Home</a></header><section class="subcontent"><div class="kicker">Guided Path Noida · System Index</div><h1>Administration</h1><p>Management dashboard and system controls page content goes here...</p></section><footer class="subfoot">Guided Path Noida · GPN Central</footer></main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0A192F"><title>Administration | GPN Central</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="gpn-icon-192.png"><link rel="stylesheet" href="style.css"></head>
+<body><main class="subshell">
+<header class="subtop"><span class="subbrand"><span class="dot"></span>GPN CENTRAL</span><a class="back" href="index.html">← App Home</a></header>
+
+<section class="page-hero">
+  <div class="kicker">Guided Path Noida · System Index <span class="badge-sample">Sample Page</span></div>
+  <h1><span class="badge-icon">⚙️</span> Administration</h1>
+  <p class="lede">Management dashboard for teachers and centre staff — classes, student records, attendance and fee controls. Navigation outline only; role-based access will be enforced server-side in a later phase.</p>
+  <div class="pill-row">
+    <span class="pill"><i></i>Teacher Dashboard</span>
+    <span class="pill"><i></i>Assigned Classes</span>
+    <span class="pill"><i></i>Student Records</span>
+    <span class="pill"><i></i>Attendance</span>
+    <span class="pill"><i></i>Fee Status</span>
+  </div>
+</section>
+
+<section class="subcontent">
+  <h3>What this section will include</h3>
+  <div class="info-grid">
+    <div class="info-card"><span class="ic">🧑‍🏫</span><h4>Teacher Dashboard</h4><p>Overview of today's classes, pending tasks and announcements.</p></div>
+    <div class="info-card"><span class="ic">📘</span><h4>Assigned Classes</h4><p>Subjects and batches assigned to each mentor.</p></div>
+    <div class="info-card"><span class="ic">🗃️</span><h4>Student Records</h4><p>Searchable list of enrolled students with class and contact details.</p></div>
+    <div class="info-card"><span class="ic">✅</span><h4>Attendance</h4><p>Mark and review daily attendance per batch.</p></div>
+    <div class="info-card"><span class="ic">💳</span><h4>Fee Status</h4><p>Due, paid and overdue fee tracking per student.</p></div>
+  </div>
+
+  <div class="note-box"><b>Security note —</b> access control for this module must be enforced on the backend, not only by hiding buttons in the interface — per the project's working rules.</div>
+</section>
+
+<nav class="footer-nav"><a href="index.html">Home</a><a href="contact.html">Contact Us</a><a href="locate-us.html">Locate Us</a><a href="disclaimer.html">Disclaimer</a></nav>
+<p class="subfoot">Guided Path Noida · GPN Central</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
