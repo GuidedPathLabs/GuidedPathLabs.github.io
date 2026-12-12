@@ -1,0 +1,20 @@
+{
+  "pack": "02",
+  "category": "Animals",
+  "style": "glossy softly dimensional cartoon SVG",
+  "background": "transparent",
+  "viewBox": "0 0 100 100",
+  "icons": [
+    "cat.svg",
+    "dog.svg",
+    "fish.svg",
+    "rabbit.svg",
+    "elephant.svg",
+    "lion.svg",
+    "monkey.svg",
+    "turtle.svg",
+    "bird.svg",
+    "cow.svg",
+    "butterfly.svg"
+  ]
+}
