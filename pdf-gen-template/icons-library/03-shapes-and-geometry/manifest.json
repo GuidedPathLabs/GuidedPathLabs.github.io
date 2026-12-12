@@ -1,0 +1,20 @@
+{
+  "pack": "03",
+  "category": "Shapes and Geometry",
+  "style": "glossy softly dimensional cartoon SVG",
+  "background": "transparent",
+  "viewBox": "0 0 100 100",
+  "icons": [
+    "circle.svg",
+    "square.svg",
+    "triangle.svg",
+    "rectangle.svg",
+    "oval.svg",
+    "star.svg",
+    "cube.svg",
+    "cylinder.svg",
+    "cone.svg",
+    "sphere.svg",
+    "hexagon.svg"
+  ]
+}
