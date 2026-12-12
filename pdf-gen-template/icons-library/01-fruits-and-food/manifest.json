@@ -1,0 +1,19 @@
+{
+  "pack": "01",
+  "category": "Fruits and Food",
+  "style": "glossy softly dimensional cartoon SVG",
+  "background": "transparent",
+  "viewBox": "0 0 100 100",
+  "icons": [
+    "apple.svg",
+    "orange.svg",
+    "banana.svg",
+    "grapes.svg",
+    "strawberry.svg",
+    "watermelon.svg",
+    "pear.svg",
+    "pineapple.svg",
+    "mango.svg",
+    "lemon.svg"
+  ]
+}
